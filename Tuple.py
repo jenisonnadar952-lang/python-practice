@@ -1,0 +1,31 @@
+tup = (2, 1, 3, 1)
+print(type(tup))
+print(tup[0])
+print(tup[1])
+
+tup1 = ()
+print(tup1)
+print(type(tup1))
+
+tup2 = (1)  #class=integer
+print(tup2)
+print(type(tup2))
+
+tup3 = (1,) #class=tuple
+print(tup3)
+print(type(tup3))
+
+tup4 = (1.0) #class=float
+print(tup4)
+print(type(tup4))
+
+tup5 = ("hello")  #class=string
+print(tup5)
+print(type(tup5))
+
+tup6 = ("hello",) #class=tuple, because of comma
+print(tup6)
+print(type(tup6))
+
+
+
