@@ -1,0 +1,6 @@
+a = open("smile.txt","r")
+data = a.read()
+print(type(data))
+print(data)
+print(a.read())
+a.close()
